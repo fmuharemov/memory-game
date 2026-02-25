@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Memory Game</h1>
+
+        <div class="info">
+            <p>⏱ Vrijeme: <span id="timer">0</span> s</p>
+            <p>🔁 Potezi: <span id="moves">0</span></p>
+        </div>
+
+        <div class="game-board" id="gameBoard"></div>
+
+        <button id="restartBtn">Restart</button>
+
+        <div class="overlay" id="overlay">
+            <div class="winner-box">
+                <h2>🎉 Bravo!</h2>
+                <p>Povezali ste sve kartice!</p>
+                <p>⏱ Vrijeme: <span id="finalTime"></span> s</p>
+                <p>🔁 Potezi: <span id="finalMoves"></span></p>
+                <button id="playAgain">Igraj ponovo</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
